@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+hotel.log
+notice.log
+adversarial_*.log
+state/
+practice-console.log
+events.jsonl
+
+# Credentials and local run data
+.env
+.env.*
+.venv/
+*.log
+*.jsonl
+*.pem
+*.key
